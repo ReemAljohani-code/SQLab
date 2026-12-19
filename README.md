@@ -34,4 +34,4 @@ Upload the contents of `dist-github` to the publishing branch. The build uses `/
 
 ## Educational scope
 
-All records are synthetic. This is an educational development pilot, not a clinical system. Faculty review and formal learner evaluation are under development. Source attribution and introductory/partial curriculum mappings are available in the lesson notes. No institutional affiliation, conference endorsement, continuing medical education credit, or educational effectiveness is claimed.
+All records are synthetic. This is an educational development pilot, not a clinical system. Faculty review and formal learner evaluation are under development. The source archive includes attribution and partial curriculum mappings. No institutional affiliation, conference endorsement, continuing medical education credit, or educational effectiveness is claimed.

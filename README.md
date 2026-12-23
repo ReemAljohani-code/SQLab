@@ -18,6 +18,10 @@ The website is hosted on GitHub Pages. No account or installation is needed to u
 
 Topics include SQL basics, filtering, summaries, joins, specimen quality, turnaround time, laboratory workload, and repeated test requests. Queries run in a real SQLite engine in the browser. Progress is stored only in the current browser.
 
+## SQL tutor
+
+Open **SQL tutor** below any exercise. It uses your query and results to guide you through missing columns, repeated rows, filters, joins and incorrect counts. Choose **Guide me**, **Explain why** or **What to try**. The bundled model offers guided help on SQL topics. Browsers with a compatible language model already installed can also generate open-ended replies. Both modes run on your device. Use synthetic data only and check suggestions against the query output.
+
 ## Source and development
 
 [Download the complete React and TypeScript source](SQLab-source.zip), including content, references, tests, and build instructions. The files at the root of this repository are the compiled GitHub Pages website.

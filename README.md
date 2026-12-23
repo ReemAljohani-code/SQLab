@@ -20,7 +20,9 @@ Topics include SQL basics, filtering, summaries, joins, specimen quality, turnar
 
 ## SQL tutor
 
-Open **SQL tutor** below any exercise. It uses your query and results to guide you through missing columns, repeated rows, filters, joins and incorrect counts. Choose **Guide me**, **Explain why** or **What to try**. The bundled model offers guided help on SQL topics. Browsers with a compatible language model already installed can also generate open-ended replies. Both modes run on your device. Use synthetic data only and check suggestions against the query output.
+New to SQL? Open the no-typing walkthrough above the first exercise. Choose which specimen details to show, narrow the list by body site and run your first query. Each line of SQL appears beside its plain-English meaning.
+
+Open **SQL tutor** below any editor to try an example, ask a question or request a clue. For example, trace one order to two result versions and see how the count changes. The guided tutor runs locally. Browsers with a compatible language model already installed can also generate open-ended replies. Use synthetic data only and check suggestions against the query output.
 
 ## Source and development
 

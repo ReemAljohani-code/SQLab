@@ -18,11 +18,11 @@ The website is hosted on GitHub Pages. No account or installation is needed to u
 
 Topics include SQL basics, filtering, summaries, joins, specimen quality, turnaround time, laboratory workload, and repeated test requests. Queries run in a real SQLite engine in the browser. Progress is stored only in the current browser.
 
-## SQL tutor
+## What if?
 
 New to SQL? Open the no-typing walkthrough above the first exercise. Choose which specimen details to show, narrow the list by body site and run your first query. Each line of SQL appears beside its plain-English meaning.
 
-Open **SQL tutor** below any editor to try an example, ask a question or request a clue. For example, trace one order to two result versions and see how the count changes. The guided tutor runs locally. Browsers with a compatible language model already installed can also generate open-ended replies. Use synthetic data only and check suggestions against the query output.
+Choose **What if?** below any editor to explore one of 37 interactive examples. Switch between counting rows, orders and specimens to see how two reports for one order change the total. Each experiment shows the SQL behind your choices and leaves your exercise code and progress untouched.
 
 ## Source and development
 
